@@ -1,0 +1,8 @@
+.godot/
+*.import
+*.keystore
+*.jks
+*.apk
+*.avi
+*.mp4
+*.zip
